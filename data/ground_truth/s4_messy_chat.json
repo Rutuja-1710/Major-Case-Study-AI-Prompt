@@ -1,0 +1,90 @@
+{
+  "name": "Scenario 4 - Messy chat with noise",
+  "today": "2026-12-07",
+  "source": "chat",
+  "focus": "Chit-chat, questions, @mentions, relative dates (EOD, next Monday), informal wording",
+  "tasks": [
+    {
+      "match": [
+        "escalation"
+      ],
+      "assignee": "Rahul",
+      "deadline": "2026-12-07",
+      "priority": "High",
+      "status": "Pending",
+      "category": "General",
+      "flags": []
+    },
+    {
+      "match": [
+        "status email"
+      ],
+      "assignee": "Priya",
+      "deadline": "2026-12-07",
+      "priority": "High",
+      "status": "Pending",
+      "category": "Meeting/Communication",
+      "flags": []
+    },
+    {
+      "match": [
+        "budget sheet"
+      ],
+      "assignee": "Priya",
+      "deadline": "2026-12-10",
+      "priority": "Medium",
+      "status": "Pending",
+      "category": "Finance/Admin",
+      "flags": []
+    },
+    {
+      "match": [
+        "meeting room"
+      ],
+      "assignee": "Meera",
+      "deadline": "2026-12-14",
+      "priority": "Medium",
+      "status": "Pending",
+      "category": "Meeting/Communication",
+      "flags": []
+    },
+    {
+      "match": [
+        "jira tickets"
+      ],
+      "assignee": null,
+      "deadline": null,
+      "priority": "Low",
+      "status": "Pending",
+      "category": "General",
+      "flags": [
+        "UNASSIGNED",
+        "NO_DEADLINE"
+      ]
+    },
+    {
+      "match": [
+        "performance report"
+      ],
+      "assignee": "Kabir",
+      "deadline": "2026-12-18",
+      "priority": "Low",
+      "status": "In Progress",
+      "category": "Documentation",
+      "flags": []
+    },
+    {
+      "match": [
+        "build is broken"
+      ],
+      "assignee": "Rahul",
+      "deadline": null,
+      "priority": "High",
+      "status": "Pending",
+      "category": "Development",
+      "flags": [
+        "NO_DEADLINE"
+      ]
+    }
+  ]
+}

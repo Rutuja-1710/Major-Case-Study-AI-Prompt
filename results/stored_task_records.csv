@@ -1,0 +1,20 @@
+id,title,assignee,deadline,priority,status,category,source,engine,flags,created_at,updated_at
+1,Look into the escalation,Rahul,2026-12-09,High,Pending,General,chat,offline,[],2026-12-09T22:04:48,2026-12-09T22:04:48
+2,Update the client with a status email,Priya,2026-12-09,High,Pending,Meeting/Communication,chat,offline,[],2026-12-09T22:04:48,2026-12-09T22:04:48
+3,Finish the budget sheet,Priya,2026-12-10,Medium,Blocked,Finance/Admin,chat,offline,[],2026-12-09T22:04:48,2026-12-09T22:04:48
+4,Book the meeting room for the retro,Meera,2026-12-14,Medium,Pending,Meeting/Communication,chat,offline,[],2026-12-09T22:04:48,2026-12-09T22:04:48
+5,Clean up the old Jira tickets,,,Low,Pending,General,chat,offline,"[""NO_DEADLINE"", ""UNASSIGNED""]",2026-12-09T22:04:48,2026-12-09T22:04:48
+6,Performance report,Kabir,2026-12-18,Low,In Progress,Documentation,chat,offline,[],2026-12-09T22:04:48,2026-12-09T22:04:48
+7,Fix the build,Rahul,,High,Pending,Development,chat,offline,"[""NO_DEADLINE""]",2026-12-09T22:04:48,2026-12-09T22:04:48
+8,Fix the login timeout bug,Rahul,2026-12-16,High,Done,Development,email,offline,[],2026-12-09T22:04:48,2026-12-09T22:04:48
+9,Update the user guide with the new screenshots,Priya,2026-12-11,Medium,Done,Documentation,email,offline,[],2026-12-09T22:04:48,2026-12-09T22:04:48
+10,Send the revised invoice to the client,Meera,2026-12-10,High,Pending,Finance/Admin,email,offline,[],2026-12-09T22:04:48,2026-12-09T22:04:48
+11,Run the regression tests on the staging server,Kabir,2026-12-11,Medium,Pending,Testing/QA,email,offline,[],2026-12-09T22:04:48,2026-12-09T22:04:48
+12,Share the demo recording with the whole team,,,Low,Pending,Meeting/Communication,email,offline,"[""NO_DEADLINE"", ""UNASSIGNED""]",2026-12-09T22:04:48,2026-12-09T22:04:48
+13,Deploy the hotfix to production,Rahul,,Medium,Done,Development,email,offline,[],2026-12-09T22:04:48,2026-12-09T22:04:48
+14,Complete the vendor comparison sheet,Priya,,Low,Done,Research/Planning,email,offline,[],2026-12-09T22:04:48,2026-12-09T22:04:48
+15,Onboarding presentation,Meera,2026-12-10,Medium,In Progress,Documentation,email,offline,[],2026-12-09T22:04:48,2026-12-09T22:04:48
+16,Kabir is blocked on the test data,Kabir,,Low,Blocked,Testing/QA,email,offline,"[""NO_DEADLINE""]",2026-12-09T22:04:48,2026-12-09T22:04:48
+17,Submit the tax filing documents,Meera,2026-12-01,High,Pending,Documentation,email,offline,"[""OVERDUE""]",2026-12-09T22:04:48,2026-12-09T22:04:48
+18,Send the monthly attendance report,Priya,2026-12-31,Low,Pending,Documentation,email,offline,[],2026-12-09T22:04:48,2026-12-09T22:04:48
+19,Schedule a retrospective,,2026-12-18,Low,Pending,Meeting/Communication,email,offline,"[""UNASSIGNED""]",2026-12-09T22:04:48,2026-12-09T22:04:48

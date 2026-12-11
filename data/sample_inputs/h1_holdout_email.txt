@@ -1,0 +1,12 @@
+Hi all,
+
+Following today's call with the vendor, a few things:
+1. Neha, can you send the signed NDA back to legal by 9 Dec?
+2. Arjun is going to set up the staging database before the weekend.
+3. We must renew the SSL certificate before it expires on 15/12 - this is critical.
+4. Could someone review the pricing page copy? No rush.
+5. I've already booked the conference room for Thursday's workshop.
+Also remember to back up the old servers at some point this month.
+
+Thanks,
+Anita

@@ -1,0 +1,39 @@
+task_id,scenario,source,keywords,assignee,deadline,priority,status,category,expected_flags,reference_date
+H1-1,Hold-out - unseen email (not used while building the rules),email,nda,Neha,2026-12-09,Medium,Pending,Meeting/Communication,,2026-12-07
+H1-2,Hold-out - unseen email (not used while building the rules),email,staging database,Arjun,2026-12-11,Medium,Pending,Development,,2026-12-07
+H1-3,Hold-out - unseen email (not used while building the rules),email,ssl,,2026-12-15,High,Pending,Development,UNASSIGNED,2026-12-07
+H1-4,Hold-out - unseen email (not used while building the rules),email,pricing page,,,Low,Pending,Documentation,"UNASSIGNED,NO_DEADLINE",2026-12-07
+H1-5,Hold-out - unseen email (not used while building the rules),email,conference room,Anita,,,Done,Meeting/Communication,,2026-12-07
+H1-6,Hold-out - unseen email (not used while building the rules),email,back up servers,,,Low,Pending,Development,"UNASSIGNED,NO_DEADLINE",2026-12-07
+S1-1,Scenario 1 - Clear email with named owners,email,login bug,Rahul,2026-12-09,High,Pending,Development,,2026-12-07
+S1-2,Scenario 1 - Clear email with named owners,email,user guide,Priya,2026-12-11,Medium,Pending,Documentation,,2026-12-07
+S1-3,Scenario 1 - Clear email with named owners,email,invoice,Meera,2026-12-08,High,Pending,Finance/Admin,,2026-12-07
+S1-4,Scenario 1 - Clear email with named owners,email,regression,Kabir,2026-12-11,Medium,Pending,Testing/QA,,2026-12-07
+S1-5,Scenario 1 - Clear email with named owners,email,demo recording,,,Low,Pending,Meeting/Communication,"UNASSIGNED,NO_DEADLINE",2026-12-07
+S2-1,Scenario 2 - Conflicting deadlines,email,deploy payment,Rahul,2026-12-10,High,Pending,Development,WORKLOAD_CLASH,2026-12-07
+S2-2,Scenario 2 - Conflicting deadlines,email,checkout crash,Rahul,2026-12-10,High,Pending,Development,WORKLOAD_CLASH,2026-12-07
+S2-3,Scenario 2 - Conflicting deadlines,email,api documentation,Rahul,2026-12-10,Medium,Pending,Documentation,WORKLOAD_CLASH,2026-12-07
+S2-4,Scenario 2 - Conflicting deadlines,email,release notes,Priya,2026-12-08,High,Pending,Documentation,DEADLINE_CONFLICT,2026-12-07
+S2-5,Scenario 2 - Conflicting deadlines,email,test payment,Kabir,2026-12-09,Medium,Pending,Testing/QA,,2026-12-07
+S2-6,Scenario 2 - Conflicting deadlines,email,security audit,Kabir,2026-12-10,Medium,Pending,General,DEADLINE_CONFLICT,2026-12-07
+S3-1,Scenario 3 - Incomplete responsibilities,meeting,kyc,,,Low,Pending,Finance/Admin,"UNASSIGNED,NO_DEADLINE",2026-12-07
+S3-2,Scenario 3 - Incomplete responsibilities,meeting,vendor contract,,,Low,Pending,Finance/Admin,"UNASSIGNED,NO_DEADLINE",2026-12-07
+S3-3,Scenario 3 - Incomplete responsibilities,meeting,vendor account,Meera,,Low,Pending,Finance/Admin,NO_DEADLINE,2026-12-07
+S3-4,Scenario 3 - Incomplete responsibilities,meeting,onboarding checklist,,2026-12-11,Medium,Pending,Documentation,UNASSIGNED,2026-12-07
+S3-5,Scenario 3 - Incomplete responsibilities,meeting,api credentials,Rahul,,Low,Pending,Meeting/Communication,NO_DEADLINE,2026-12-07
+S3-6,Scenario 3 - Incomplete responsibilities,meeting,legal nda,,,Low,Pending,Meeting/Communication,"UNASSIGNED,NO_DEADLINE",2026-12-07
+S3-7,Scenario 3 - Incomplete responsibilities,meeting,welcome email,,,Low,Pending,Meeting/Communication,"UNASSIGNED,NO_DEADLINE",2026-12-07
+S4-1,Scenario 4 - Messy chat with noise,chat,escalation,Rahul,2026-12-07,High,Pending,General,,2026-12-07
+S4-2,Scenario 4 - Messy chat with noise,chat,status email,Priya,2026-12-07,High,Pending,Meeting/Communication,,2026-12-07
+S4-3,Scenario 4 - Messy chat with noise,chat,budget sheet,Priya,2026-12-10,Medium,Pending,Finance/Admin,,2026-12-07
+S4-4,Scenario 4 - Messy chat with noise,chat,meeting room,Meera,2026-12-14,Medium,Pending,Meeting/Communication,,2026-12-07
+S4-5,Scenario 4 - Messy chat with noise,chat,jira tickets,,,Low,Pending,General,"UNASSIGNED,NO_DEADLINE",2026-12-07
+S4-6,Scenario 4 - Messy chat with noise,chat,performance report,Kabir,2026-12-18,Low,In Progress,Documentation,,2026-12-07
+S4-7,Scenario 4 - Messy chat with noise,chat,build is broken,Rahul,,High,Pending,Development,NO_DEADLINE,2026-12-07
+S5-1,Scenario 5 - Status updates and overdue work,email,hotfix,Rahul,,,Done,Development,,2026-12-07
+S5-2,Scenario 5 - Status updates and overdue work,email,vendor comparison,Priya,,,Done,Research/Planning,,2026-12-07
+S5-3,Scenario 5 - Status updates and overdue work,email,onboarding presentation,Meera,2026-12-10,Medium,In Progress,Documentation,,2026-12-07
+S5-4,Scenario 5 - Status updates and overdue work,email,test data,Kabir,,Medium,Blocked,General,NO_DEADLINE,2026-12-07
+S5-5,Scenario 5 - Status updates and overdue work,email,tax filing,Meera,2026-12-01,High,Pending,Finance/Admin,OVERDUE,2026-12-07
+S5-6,Scenario 5 - Status updates and overdue work,email,attendance report,Priya,2026-12-31,Low,Pending,Documentation,,2026-12-07
+S5-7,Scenario 5 - Status updates and overdue work,email,retrospective,,2026-12-18,Low,Pending,Meeting/Communication,UNASSIGNED,2026-12-07

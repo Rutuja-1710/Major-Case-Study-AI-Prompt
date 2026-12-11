@@ -1,0 +1,16 @@
+Subject: Sprint 14 wrap-up and next steps
+From: Anita Rao
+To: Rahul, Priya, Meera, Kabir
+
+Hi team,
+
+Thanks for the good demo yesterday. Here is what we need before the client review next week.
+
+Rahul will fix the login timeout bug by Wednesday. It is blocking the client demo, so please treat it as urgent.
+Priya, please update the user guide with the new screenshots before 11 Dec.
+Meera should send the revised invoice to the client by tomorrow.
+Kabir will run the regression tests on the staging server by Friday.
+Also, please share the demo recording with the whole team when you can.
+
+Regards,
+Anita

@@ -1,0 +1,21 @@
+2026-12-09T22:04:48 [OVERDUE] to Meera: 'Submit the tax filing documents' is 8 day(s) overdue (was due 2026-12-01). Priority: High.
+2026-12-09T22:04:48 [DUE_TODAY] to Rahul: 'Look into the escalation' is due TODAY. Priority: High. Status: Pending.
+2026-12-09T22:04:48 [DUE_TODAY] to Priya: 'Update the client with a status email' is due TODAY. Priority: High. Status: Pending.
+2026-12-09T22:04:48 [DUE_TOMORROW] to Meera: 'Send the revised invoice to the client' is due tomorrow (2026-12-10). Priority: High. Status: Pending.
+2026-12-09T22:04:48 [DUE_TOMORROW] to Priya: 'Finish the budget sheet' is due tomorrow (2026-12-10). Priority: Medium. Status: Blocked.
+2026-12-09T22:04:48 [DUE_TOMORROW] to Meera: 'Onboarding presentation' is due tomorrow (2026-12-10). Priority: Medium. Status: In Progress.
+2026-12-09T22:04:48 [UNASSIGNED] to Team lead: 'Schedule a retrospective' has no owner yet. Please assign it.
+2026-12-09T22:04:48 [UNASSIGNED] to Team lead: 'Clean up the old Jira tickets' has no owner yet. Please assign it.
+2026-12-09T22:04:48 [UNASSIGNED] to Team lead: 'Share the demo recording with the whole team' has no owner yet. Please assign it.
+2026-12-10T22:32:06 [OVERDUE] to Meera: 'Submit the tax filing documents' is 9 day(s) overdue (was due 2026-12-01). Priority: High.
+2026-12-10T22:32:06 [OVERDUE] to Rahul: 'Look into the escalation' is 1 day(s) overdue (was due 2026-12-09). Priority: High.
+2026-12-10T22:32:06 [OVERDUE] to Priya: 'Update the client with a status email' is 1 day(s) overdue (was due 2026-12-09). Priority: High.
+2026-12-10T22:32:06 [DUE_TODAY] to Meera: 'Send the revised invoice to the client' is due TODAY. Priority: High. Status: Pending.
+2026-12-10T22:32:06 [DUE_TODAY] to Rutuja: 'ai prompt case study' is due TODAY. Priority: High. Status: Pending.
+2026-12-10T22:32:06 [DUE_TODAY] to Kabir: 'Complete the security audit checklist' is due TODAY. Priority: High. Status: Pending.
+2026-12-10T22:32:06 [DUE_TODAY] to Priya: 'Finish the budget sheet' is due TODAY. Priority: Medium. Status: Blocked.
+2026-12-10T22:32:06 [DUE_TODAY] to Meera: 'Onboarding presentation' is due TODAY. Priority: Medium. Status: In Progress.
+2026-12-10T22:32:06 [DUE_TOMORROW] to Kabir: 'Run the regression tests on the staging server' is due tomorrow (2026-12-11). Priority: Medium. Status: Pending.
+2026-12-10T22:32:06 [UNASSIGNED] to Team lead: 'Schedule a retrospective' has no owner yet. Please assign it.
+2026-12-10T22:32:06 [UNASSIGNED] to Team lead: 'Clean up the old Jira tickets' has no owner yet. Please assign it.
+2026-12-10T22:32:06 [UNASSIGNED] to Team lead: 'Share the demo recording with the whole team' has no owner yet. Please assign it.

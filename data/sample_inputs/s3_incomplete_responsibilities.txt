@@ -1,0 +1,13 @@
+Meeting notes - Vendor onboarding sync
+Attendees: Anita, Rahul, Meera
+
+Action items:
+- Someone needs to collect the vendor KYC documents.
+- We should review the vendor contract at some point.
+- Meera will set up the vendor account in the finance system.
+- The onboarding checklist needs to be updated before Friday.
+- Rahul to share the API credentials with the vendor.
+- Follow up with legal about the NDA.
+- Nice to have: create a welcome email template for new vendors.
+
+Discussion: the vendor was happy with the timeline.

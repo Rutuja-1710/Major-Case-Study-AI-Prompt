@@ -1,0 +1,10 @@
+[10:02] Anita: morning all. big week, client escalation came in overnight
+[10:03] Rahul: I'll look into the escalation right now, probably done by EOD
+[10:04] Anita: thanks. Priya can you update the client with a status email today?
+[10:05] Priya: sure. also I need to finish the budget sheet by Thursday
+[10:07] Meera: lol the coffee machine is broken again
+[10:08] Kabir: @Meera please book the meeting room for the retro next Monday
+[10:09] Anita: and someone should clean up the old Jira tickets whenever
+[10:10] Kabir: I'm working on the performance report, should be ready by 18 Dec
+[10:12] Rahul: did anyone see the build failing?
+[10:13] Anita: yes the build is broken, Rahul please fix it asap, it blocks everyone

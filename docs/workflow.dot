@@ -1,0 +1,20 @@
+digraph G {
+  rankdir=LR; fontname="Helvetica"; node [fontname="Helvetica", shape=box, style="rounded,filled", fillcolor="#EAF2FB", color="#2B6CB0"]; edge [color="#555555"];
+  subgraph cluster_in { label="Inputs"; style=dashed; color="#999999";
+    email [label="Emails"]; chat [label="Chat messages"]; meet [label="Meeting notes"]; manual [label="Manual form"]; inbox [label="inbox/ folder\n(automation)"]; }
+  subgraph cluster_chain { label="Prompt chain (prompts.py, V1 / V2 / V3)"; style=dashed; color="#2B6CB0";
+    p1 [label="1. Extract\ntasks, owner,\ndeadline words, status", fillcolor="#FEF3C7", color="#B7791F"];
+    p2 [label="2. Classify\n8 categories", fillcolor="#FEF3C7", color="#B7791F"];
+    p3 [label="3. Prioritise\nrubric + dates", fillcolor="#FEF3C7", color="#B7791F"];
+    p4 [label="4. Action plan\nsubtasks, order, risks", fillcolor="#FEF3C7", color="#B7791F"]; }
+  engine [label="AI engine\nOllama / Gemini / Groq", shape=component, fillcolor="#E9D8FD", color="#6B46C1"];
+  rules [label="Offline rule engine\n(fallback + baseline)", shape=component, fillcolor="#E9D8FD", color="#6B46C1"];
+  dates [label="dates.py\nresolve 'by Friday'\nto a real date"];
+  val [label="Validator\nmerge duplicates\nflags: unassigned, no deadline,\noverdue, conflict, clash,\nAI vs rubric mismatch", fillcolor="#FED7D7", color="#C53030"];
+  db [label="SQLite\ntasks, history,\nnotifications", shape=cylinder, fillcolor="#C6F6D5", color="#2F855A"];
+  dash [label="Streamlit dashboard\nKPIs, charts, editable table,\naction plan", fillcolor="#C6F6D5", color="#2F855A"];
+  auto [label="Automation\nstatus updater,\nreminders (log, e-mail, Telegram)", fillcolor="#C6F6D5", color="#2F855A"];
+  {email chat meet manual} -> p1; inbox -> p1;
+  p1 -> p2 -> p3 -> p4; engine -> p1 [style=dashed]; engine -> p3 [style=dashed]; rules -> p1 [style=dotted, label="if AI fails"];
+  p1 -> dates [style=dashed]; p4 -> val -> db; db -> dash; db -> auto; auto -> db [label="status updates"];
+}

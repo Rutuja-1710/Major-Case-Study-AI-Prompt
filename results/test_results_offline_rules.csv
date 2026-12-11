@@ -1,0 +1,39 @@
+scenario,expected_task,found,pred_title,assignee_exp,assignee_pred,deadline_exp,deadline_pred,priority_exp,priority_pred,status_exp,status_pred,category_exp,category_pred,flags_exp,flags_pred
+Hold-out - unseen email (not used while building the rules),nda,True,Send the signed NDA back to legal,Neha,Neha,2026-12-09,2026-12-09,Medium,Medium,Pending,Pending,Meeting/Communication,General,,
+Hold-out - unseen email (not used while building the rules),staging database,True,Set up the staging database before the weekend,Arjun,Arjun,2026-12-11,,Medium,Low,Pending,Pending,Development,Development,,NO_DEADLINE
+Hold-out - unseen email (not used while building the rules),ssl,True,Renew the SSL certificate before it expires,,,2026-12-15,2026-12-15,High,High,Pending,Pending,Development,Finance/Admin,UNASSIGNED,UNASSIGNED
+Hold-out - unseen email (not used while building the rules),pricing page,True,Review the pricing page copy,,,,,Low,Low,Pending,Pending,Documentation,General,"UNASSIGNED,NO_DEADLINE","NO_DEADLINE,UNASSIGNED"
+Hold-out - unseen email (not used while building the rules),conference room,True,I've already booked the conference room for Thursday's workshop,Anita,,,,,Low,Done,Done,Meeting/Communication,General,,
+Hold-out - unseen email (not used while building the rules),back up servers,True,Back up the old servers this month,,,,,Low,Low,Pending,Pending,Development,Development,"UNASSIGNED,NO_DEADLINE","NO_DEADLINE,UNASSIGNED"
+Scenario 1 - Clear email with named owners,login bug,True,Fix the login timeout bug,Rahul,Rahul,2026-12-09,2026-12-09,High,High,Pending,Pending,Development,Development,,
+Scenario 1 - Clear email with named owners,user guide,True,Update the user guide with the new screenshots,Priya,Priya,2026-12-11,2026-12-11,Medium,Medium,Pending,Pending,Documentation,Documentation,,
+Scenario 1 - Clear email with named owners,invoice,True,Send the revised invoice to the client,Meera,Meera,2026-12-08,2026-12-08,High,High,Pending,Pending,Finance/Admin,Finance/Admin,,
+Scenario 1 - Clear email with named owners,regression,True,Run the regression tests on the staging server,Kabir,Kabir,2026-12-11,2026-12-11,Medium,Medium,Pending,Pending,Testing/QA,Testing/QA,,
+Scenario 1 - Clear email with named owners,demo recording,True,Share the demo recording with the whole team,,,,,Low,Low,Pending,Pending,Meeting/Communication,Meeting/Communication,"UNASSIGNED,NO_DEADLINE","NO_DEADLINE,UNASSIGNED"
+Scenario 2 - Conflicting deadlines,deploy payment,True,Deploy the payment module to production,Rahul,Rahul,2026-12-10,2026-12-10,High,High,Pending,Pending,Development,Development,WORKLOAD_CLASH,WORKLOAD_CLASH
+Scenario 2 - Conflicting deadlines,checkout crash,True,Fix the checkout crash,Rahul,Rahul,2026-12-10,2026-12-10,High,High,Pending,Pending,Development,Development,WORKLOAD_CLASH,WORKLOAD_CLASH
+Scenario 2 - Conflicting deadlines,api documentation,True,Finalise the API documentation,Rahul,Rahul,2026-12-10,2026-12-10,Medium,Medium,Pending,Pending,Documentation,Documentation,WORKLOAD_CLASH,WORKLOAD_CLASH
+Scenario 2 - Conflicting deadlines,release notes,True,Prepare the release notes,Priya,Priya,2026-12-08,2026-12-08,High,High,Pending,Pending,Documentation,Documentation,DEADLINE_CONFLICT,DEADLINE_CONFLICT
+Scenario 2 - Conflicting deadlines,test payment,True,Test the payment module,Kabir,Kabir,2026-12-09,2026-12-09,Medium,Medium,Pending,Pending,Testing/QA,Testing/QA,,
+Scenario 2 - Conflicting deadlines,security audit,True,Complete the security audit checklist,Kabir,Kabir,2026-12-10,2026-12-10,Medium,Medium,Pending,Pending,General,Documentation,DEADLINE_CONFLICT,DEADLINE_CONFLICT
+Scenario 3 - Incomplete responsibilities,kyc,True,Collect the vendor KYC documents,,,,,Low,Low,Pending,Pending,Finance/Admin,Finance/Admin,"UNASSIGNED,NO_DEADLINE","NO_DEADLINE,UNASSIGNED"
+Scenario 3 - Incomplete responsibilities,vendor contract,True,Review the vendor contract,,,,,Low,Low,Pending,Pending,Finance/Admin,Finance/Admin,"UNASSIGNED,NO_DEADLINE","NO_DEADLINE,UNASSIGNED"
+Scenario 3 - Incomplete responsibilities,vendor account,True,Set up the vendor account in the finance system,Meera,Meera,,,Low,Low,Pending,Pending,Finance/Admin,Finance/Admin,NO_DEADLINE,NO_DEADLINE
+Scenario 3 - Incomplete responsibilities,onboarding checklist,True,Update the onboarding checklist,,,2026-12-11,2026-12-11,Medium,Medium,Pending,Pending,Documentation,Documentation,UNASSIGNED,UNASSIGNED
+Scenario 3 - Incomplete responsibilities,api credentials,True,Share the API credentials with the vendor,Rahul,Rahul,,,Low,Low,Pending,Pending,Meeting/Communication,Finance/Admin,NO_DEADLINE,NO_DEADLINE
+Scenario 3 - Incomplete responsibilities,legal nda,True,Follow up with legal about the NDA,,,,,Low,Low,Pending,Pending,Meeting/Communication,Meeting/Communication,"UNASSIGNED,NO_DEADLINE","NO_DEADLINE,UNASSIGNED"
+Scenario 3 - Incomplete responsibilities,welcome email,True,Create a welcome email template for new vendors,,,,,Low,Low,Pending,Pending,Meeting/Communication,Finance/Admin,"UNASSIGNED,NO_DEADLINE","NO_DEADLINE,UNASSIGNED"
+Scenario 4 - Messy chat with noise,escalation,True,Look into the escalation,Rahul,Rahul,2026-12-07,2026-12-07,High,High,Pending,Pending,General,General,,
+Scenario 4 - Messy chat with noise,status email,True,Update the client with a status email,Priya,Priya,2026-12-07,2026-12-07,High,High,Pending,Pending,Meeting/Communication,Meeting/Communication,,
+Scenario 4 - Messy chat with noise,budget sheet,True,Finish the budget sheet,Priya,Priya,2026-12-10,2026-12-10,Medium,Medium,Pending,Pending,Finance/Admin,Finance/Admin,,
+Scenario 4 - Messy chat with noise,meeting room,True,Book the meeting room for the retro,Meera,Meera,2026-12-14,2026-12-14,Medium,Medium,Pending,Pending,Meeting/Communication,Meeting/Communication,,
+Scenario 4 - Messy chat with noise,jira tickets,True,Clean up the old Jira tickets,,,,,Low,Low,Pending,Pending,General,General,"UNASSIGNED,NO_DEADLINE","NO_DEADLINE,UNASSIGNED"
+Scenario 4 - Messy chat with noise,performance report,True,Performance report,Kabir,Kabir,2026-12-18,2026-12-18,Low,Low,In Progress,In Progress,Documentation,Documentation,,
+Scenario 4 - Messy chat with noise,build is broken,True,Fix the build,Rahul,Rahul,,,High,High,Pending,Pending,Development,Development,NO_DEADLINE,NO_DEADLINE
+Scenario 5 - Status updates and overdue work,hotfix,True,Deploy the hotfix to production,Rahul,Rahul,,,,Medium,Done,Done,Development,Development,,
+Scenario 5 - Status updates and overdue work,vendor comparison,True,Complete the vendor comparison sheet,Priya,Priya,,,,Low,Done,Done,Research/Planning,Research/Planning,,
+Scenario 5 - Status updates and overdue work,onboarding presentation,True,Onboarding presentation,Meera,Meera,2026-12-10,2026-12-10,Medium,Medium,In Progress,In Progress,Documentation,Documentation,,
+Scenario 5 - Status updates and overdue work,test data,True,Kabir is blocked on the test data,Kabir,Kabir,,,Medium,Low,Blocked,Blocked,General,Testing/QA,NO_DEADLINE,NO_DEADLINE
+Scenario 5 - Status updates and overdue work,tax filing,True,Submit the tax filing documents,Meera,Meera,2026-12-01,2026-12-01,High,High,Pending,Pending,Finance/Admin,Documentation,OVERDUE,OVERDUE
+Scenario 5 - Status updates and overdue work,attendance report,True,Send the monthly attendance report,Priya,Priya,2026-12-31,2026-12-31,Low,Low,Pending,Pending,Documentation,Documentation,,
+Scenario 5 - Status updates and overdue work,retrospective,True,Schedule a retrospective,,,2026-12-18,2026-12-18,Low,Low,Pending,Pending,Meeting/Communication,Meeting/Communication,UNASSIGNED,UNASSIGNED

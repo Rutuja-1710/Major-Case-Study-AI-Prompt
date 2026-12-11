@@ -1,0 +1,16 @@
+2026-12-09T22:04:48 RECORDED 7 new task(s) from chat_monday.txt (0 duplicates skipped) using offline
+2026-12-09T22:04:48 RECORDED 5 new task(s) from email_sprint14.txt (0 duplicates skipped) using offline
+2026-12-09T22:04:48 RECORDED 7 new task(s) from email_status.txt (0 duplicates skipped) using offline
+2026-12-09T22:04:48 STATUS #8 'Fix the login timeout bug': Pending -> Done  (from: Rahul finished the login timeout bug.)
+2026-12-09T22:04:48 STATUS #3 'Finish the budget sheet': Pending -> Blocked  (from: blocked: budget sheet - waiting for finance approval)
+2026-12-09T22:04:48 STATUS #9 'Update the user guide with the new screenshots': Pending -> Done  (from: Priya completed the user guide update.)
+NOTIFY 2026-12-09T22:04:48 [OVERDUE] to Meera: 'Submit the tax filing documents' is 8 day(s) overdue (was due 2026-12-01). Priority: High.
+NOTIFY 2026-12-09T22:04:48 [DUE_TODAY] to Rahul: 'Look into the escalation' is due TODAY. Priority: High. Status: Pending.
+NOTIFY 2026-12-09T22:04:48 [DUE_TODAY] to Priya: 'Update the client with a status email' is due TODAY. Priority: High. Status: Pending.
+NOTIFY 2026-12-09T22:04:48 [DUE_TOMORROW] to Meera: 'Send the revised invoice to the client' is due tomorrow (2026-12-10). Priority: High. Status: Pending.
+NOTIFY 2026-12-09T22:04:48 [DUE_TOMORROW] to Priya: 'Finish the budget sheet' is due tomorrow (2026-12-10). Priority: Medium. Status: Blocked.
+NOTIFY 2026-12-09T22:04:48 [DUE_TOMORROW] to Meera: 'Onboarding presentation' is due tomorrow (2026-12-10). Priority: Medium. Status: In Progress.
+NOTIFY 2026-12-09T22:04:48 [UNASSIGNED] to Team lead: 'Schedule a retrospective' has no owner yet. Please assign it.
+NOTIFY 2026-12-09T22:04:48 [UNASSIGNED] to Team lead: 'Clean up the old Jira tickets' has no owner yet. Please assign it.
+NOTIFY 2026-12-09T22:04:48 [UNASSIGNED] to Team lead: 'Share the demo recording with the whole team' has no owner yet. Please assign it.
+2026-12-09T22:04:48 REMINDERS sent=9 | open: pending=11 in_progress=2 blocked=2 overdue=1 done=4

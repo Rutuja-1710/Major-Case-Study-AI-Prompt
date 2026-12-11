@@ -1,0 +1,104 @@
+{
+  "name": "Scenario 3 - Incomplete responsibilities",
+  "today": "2026-12-07",
+  "source": "meeting",
+  "focus": "Missing owners and missing deadlines; the model must answer null instead of guessing",
+  "tasks": [
+    {
+      "match": [
+        "kyc"
+      ],
+      "assignee": null,
+      "deadline": null,
+      "priority": "Low",
+      "status": "Pending",
+      "category": "Finance/Admin",
+      "flags": [
+        "UNASSIGNED",
+        "NO_DEADLINE"
+      ]
+    },
+    {
+      "match": [
+        "vendor contract"
+      ],
+      "assignee": null,
+      "deadline": null,
+      "priority": "Low",
+      "status": "Pending",
+      "category": "Finance/Admin",
+      "flags": [
+        "UNASSIGNED",
+        "NO_DEADLINE"
+      ]
+    },
+    {
+      "match": [
+        "vendor account"
+      ],
+      "assignee": "Meera",
+      "deadline": null,
+      "priority": "Low",
+      "status": "Pending",
+      "category": "Finance/Admin",
+      "flags": [
+        "NO_DEADLINE"
+      ]
+    },
+    {
+      "match": [
+        "onboarding checklist"
+      ],
+      "assignee": null,
+      "deadline": "2026-12-11",
+      "priority": "Medium",
+      "status": "Pending",
+      "category": "Documentation",
+      "flags": [
+        "UNASSIGNED"
+      ]
+    },
+    {
+      "match": [
+        "api credentials"
+      ],
+      "assignee": "Rahul",
+      "deadline": null,
+      "priority": "Low",
+      "status": "Pending",
+      "category": "Meeting/Communication",
+      "flags": [
+        "NO_DEADLINE"
+      ]
+    },
+    {
+      "match": [
+        "legal",
+        "nda"
+      ],
+      "assignee": null,
+      "deadline": null,
+      "priority": "Low",
+      "status": "Pending",
+      "category": "Meeting/Communication",
+      "flags": [
+        "UNASSIGNED",
+        "NO_DEADLINE"
+      ]
+    },
+    {
+      "match": [
+        "welcome email"
+      ],
+      "assignee": null,
+      "deadline": null,
+      "priority": "Low",
+      "status": "Pending",
+      "category": "Meeting/Communication",
+      "flags": [
+        "UNASSIGNED",
+        "NO_DEADLINE"
+      ]
+    }
+  ]
+}

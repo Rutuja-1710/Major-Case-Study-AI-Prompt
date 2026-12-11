@@ -1,0 +1,67 @@
+{
+  "name": "Scenario 1 - Clear email with named owners",
+  "today": "2026-12-07",
+  "source": "email",
+  "focus": "Baseline: explicit owners and dates, one urgent task, one unassigned task",
+  "tasks": [
+    {
+      "match": [
+        "login",
+        "bug"
+      ],
+      "assignee": "Rahul",
+      "deadline": "2026-12-09",
+      "priority": "High",
+      "status": "Pending",
+      "category": "Development",
+      "flags": []
+    },
+    {
+      "match": [
+        "user guide"
+      ],
+      "assignee": "Priya",
+      "deadline": "2026-12-11",
+      "priority": "Medium",
+      "status": "Pending",
+      "category": "Documentation",
+      "flags": []
+    },
+    {
+      "match": [
+        "invoice"
+      ],
+      "assignee": "Meera",
+      "deadline": "2026-12-08",
+      "priority": "High",
+      "status": "Pending",
+      "category": "Finance/Admin",
+      "flags": []
+    },
+    {
+      "match": [
+        "regression"
+      ],
+      "assignee": "Kabir",
+      "deadline": "2026-12-11",
+      "priority": "Medium",
+      "status": "Pending",
+      "category": "Testing/QA",
+      "flags": []
+    },
+    {
+      "match": [
+        "demo recording"
+      ],
+      "assignee": null,
+      "deadline": null,
+      "priority": "Low",
+      "status": "Pending",
+      "category": "Meeting/Communication",
+      "flags": [
+        "UNASSIGNED",
+        "NO_DEADLINE"
+      ]
+    }
+  ]
+}

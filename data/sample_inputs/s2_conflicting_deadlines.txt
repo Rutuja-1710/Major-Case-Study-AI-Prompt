@@ -1,0 +1,13 @@
+Subject: Release 2.3 - crunch week
+From: Anita Rao
+To: Rahul, Priya, Kabir
+
+Team, we have a lot landing this week.
+
+Rahul will deploy the payment module to production by Thursday.
+Rahul will also fix the checkout crash by Thursday.
+Rahul should finalise the API documentation by Thursday as well.
+Priya will prepare the release notes by Wednesday.
+Kabir will test the payment module by Wednesday.
+Priya, please prepare the release notes by Tuesday, the client asked for them early.
+Kabir needs to complete the security audit checklist by Friday; the audit team asked for it on the 10th.

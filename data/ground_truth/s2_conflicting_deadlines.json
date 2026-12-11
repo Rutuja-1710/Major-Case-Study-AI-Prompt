@@ -1,0 +1,87 @@
+{
+  "name": "Scenario 2 - Conflicting deadlines",
+  "today": "2026-12-07",
+  "source": "email",
+  "focus": "Three tasks for one person on the same day; the same task given two different deadlines",
+  "tasks": [
+    {
+      "match": [
+        "deploy",
+        "payment"
+      ],
+      "assignee": "Rahul",
+      "deadline": "2026-12-10",
+      "priority": "High",
+      "status": "Pending",
+      "category": "Development",
+      "flags": [
+        "WORKLOAD_CLASH"
+      ]
+    },
+    {
+      "match": [
+        "checkout",
+        "crash"
+      ],
+      "assignee": "Rahul",
+      "deadline": "2026-12-10",
+      "priority": "High",
+      "status": "Pending",
+      "category": "Development",
+      "flags": [
+        "WORKLOAD_CLASH"
+      ]
+    },
+    {
+      "match": [
+        "api documentation"
+      ],
+      "assignee": "Rahul",
+      "deadline": "2026-12-10",
+      "priority": "Medium",
+      "status": "Pending",
+      "category": "Documentation",
+      "flags": [
+        "WORKLOAD_CLASH"
+      ]
+    },
+    {
+      "match": [
+        "release notes"
+      ],
+      "assignee": "Priya",
+      "deadline": "2026-12-08",
+      "priority": "High",
+      "status": "Pending",
+      "category": "Documentation",
+      "flags": [
+        "DEADLINE_CONFLICT"
+      ]
+    },
+    {
+      "match": [
+        "test",
+        "payment"
+      ],
+      "assignee": "Kabir",
+      "deadline": "2026-12-09",
+      "priority": "Medium",
+      "status": "Pending",
+      "category": "Testing/QA",
+      "flags": []
+    },
+    {
+      "match": [
+        "security audit"
+      ],
+      "assignee": "Kabir",
+      "deadline": "2026-12-10",
+      "priority": "Medium",
+      "status": "Pending",
+      "category": "General",
+      "flags": [
+        "DEADLINE_CONFLICT"
+      ]
+    }
+  ]
+}

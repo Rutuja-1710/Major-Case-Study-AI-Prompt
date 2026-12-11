@@ -1,0 +1,84 @@
+{
+  "name": "Hold-out - unseen email (not used while building the rules)",
+  "today": "2026-12-07",
+  "source": "email",
+  "holdout": true,
+  "focus": "Numbered list, 'can you', 'is going to', DD/MM date, 'before the weekend', first-person 'I've already', signature-only sender",
+  "tasks": [
+    {
+      "match": [
+        "nda"
+      ],
+      "assignee": "Neha",
+      "deadline": "2026-12-09",
+      "priority": "Medium",
+      "status": "Pending",
+      "category": "Meeting/Communication",
+      "flags": []
+    },
+    {
+      "match": [
+        "staging database"
+      ],
+      "assignee": "Arjun",
+      "deadline": "2026-12-11",
+      "priority": "Medium",
+      "status": "Pending",
+      "category": "Development",
+      "flags": []
+    },
+    {
+      "match": [
+        "ssl"
+      ],
+      "assignee": null,
+      "deadline": "2026-12-15",
+      "priority": "High",
+      "status": "Pending",
+      "category": "Development",
+      "flags": [
+        "UNASSIGNED"
+      ]
+    },
+    {
+      "match": [
+        "pricing page"
+      ],
+      "assignee": null,
+      "deadline": null,
+      "priority": "Low",
+      "status": "Pending",
+      "category": "Documentation",
+      "flags": [
+        "UNASSIGNED",
+        "NO_DEADLINE"
+      ]
+    },
+    {
+      "match": [
+        "conference room"
+      ],
+      "assignee": "Anita",
+      "deadline": null,
+      "priority": null,
+      "status": "Done",
+      "category": "Meeting/Communication",
+      "flags": []
+    },
+    {
+      "match": [
+        "back up",
+        "servers"
+      ],
+      "assignee": null,
+      "deadline": null,
+      "priority": "Low",
+      "status": "Pending",
+      "category": "Development",
+      "flags": [
+        "UNASSIGNED",
+        "NO_DEADLINE"
+      ]
+    }
+  ]
+}

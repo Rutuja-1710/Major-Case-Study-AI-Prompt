@@ -1,0 +1,13 @@
+Subject: Weekly status - Sprint 14
+From: Anita Rao
+To: Rahul, Priya, Meera, Kabir
+
+Quick update before Monday standup.
+
+Rahul has already deployed the hotfix to production.
+Priya completed the vendor comparison sheet last Friday.
+Meera is working on the onboarding presentation, due 10 Dec.
+Kabir is blocked on the test data, waiting for Rahul's database dump.
+The tax filing documents were due on 1 Dec and are still not submitted; Meera must submit them immediately.
+Priya will send the monthly attendance report by the end of the month.
+Please schedule a retrospective sometime next week.

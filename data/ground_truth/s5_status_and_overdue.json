@@ -1,0 +1,91 @@
+{
+  "name": "Scenario 5 - Status updates and overdue work",
+  "today": "2026-12-07",
+  "source": "email",
+  "focus": "Already-done work, in-progress, blocked, a missed deadline, and a vague 'sometime next week'",
+  "tasks": [
+    {
+      "match": [
+        "hotfix"
+      ],
+      "assignee": "Rahul",
+      "deadline": null,
+      "priority": null,
+      "status": "Done",
+      "category": "Development",
+      "flags": []
+    },
+    {
+      "match": [
+        "vendor comparison"
+      ],
+      "assignee": "Priya",
+      "deadline": null,
+      "priority": null,
+      "status": "Done",
+      "category": "Research/Planning",
+      "flags": []
+    },
+    {
+      "match": [
+        "onboarding presentation"
+      ],
+      "assignee": "Meera",
+      "deadline": "2026-12-10",
+      "priority": "Medium",
+      "status": "In Progress",
+      "category": "Documentation",
+      "flags": []
+    },
+    {
+      "match": [
+        "test data"
+      ],
+      "assignee": "Kabir",
+      "deadline": null,
+      "priority": "Medium",
+      "status": "Blocked",
+      "category": "General",
+      "flags": [
+        "NO_DEADLINE"
+      ]
+    },
+    {
+      "match": [
+        "tax filing"
+      ],
+      "assignee": "Meera",
+      "deadline": "2026-12-01",
+      "priority": "High",
+      "status": "Pending",
+      "category": "Finance/Admin",
+      "flags": [
+        "OVERDUE"
+      ]
+    },
+    {
+      "match": [
+        "attendance report"
+      ],
+      "assignee": "Priya",
+      "deadline": "2026-12-31",
+      "priority": "Low",
+      "status": "Pending",
+      "category": "Documentation",
+      "flags": []
+    },
+    {
+      "match": [
+        "retrospective"
+      ],
+      "assignee": null,
+      "deadline": "2026-12-18",
+      "priority": "Low",
+      "status": "Pending",
+      "category": "Meeting/Communication",
+      "flags": [
+        "UNASSIGNED"
+      ]
+    }
+  ]
+}
